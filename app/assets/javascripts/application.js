@@ -5,11 +5,9 @@
 // the compiled file.
 //
 //= require log4javascript
-//= require spin
-//= require jquery
+//= require jquery3
 //= require jquery_ujs
 //= require d3
 //= require bootstrap-datepicker
-//= require jquery.spin
 //= require kanaui/kanaui
 //= require assets/common
